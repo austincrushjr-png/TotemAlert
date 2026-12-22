@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"totemalert","version":"1.0.0","name":"Totem & Mend Alert","environment":"client","entrypoints":{"client":["totemalert.TotemAlert"]},"mixins":["totemalert.mixins.json"],"depends":{"fabricloader":">=0.18.0","minecraft":"1.21.11","java":">=21","fabric-api":"*"}}
